@@ -57,3 +57,7 @@ The dashboard provides insights into user engagement, conversion rates, and traf
 - Data Visualization
 - Business Analytics
 - Interactive Dashboard Design
+
+  Author
+Navya Thalathoti Bioinformatics Student | Aspiring Data Analyst
+
